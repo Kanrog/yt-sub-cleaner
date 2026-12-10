@@ -1,4 +1,8 @@
-# Subscription Cleaner for YouTube
+<p align="center">
+  <img src="icons/icon128.png" width="128" height="128" alt="Subscription Cleaner icon">
+</p>
+
+<h1 align="center">Subscription Cleaner for YouTube</h1>
 
 A Chrome extension that shows every channel you're subscribed to, sorted by when each
 one last uploaded. You can then unsubscribe from inactive channels in bulk, or pick them
