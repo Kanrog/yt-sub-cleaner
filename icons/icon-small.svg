@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Simplified 16px version: list rows only, last row faded (inactive) -->
+  <rect x="0" y="0" width="16" height="16" rx="3.5" fill="#e0242e"/>
+  <g fill="#fff">
+    <rect x="3" y="3" width="2" height="2"/>
+    <rect x="6" y="3" width="7" height="2"/>
+    <rect x="3" y="7" width="2" height="2"/>
+    <rect x="6" y="7" width="5" height="2"/>
+    <g opacity=".5">
+      <rect x="3" y="11" width="2" height="2"/>
+      <rect x="6" y="11" width="3" height="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a4e"/>
+      <stop offset="1" stop-color="#c8102e"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2b2b"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <!-- subscription rows: two active, one faded (inactive) -->
+  <g fill="#fff">
+    <circle cx="30" cy="34" r="9"/>
+    <rect x="46" y="28" width="56" height="12" rx="6"/>
+    <circle cx="30" cy="62" r="9"/>
+    <rect x="46" y="56" width="44" height="12" rx="6"/>
+    <g opacity=".45">
+      <circle cx="30" cy="90" r="9"/>
+      <rect x="46" y="84" width="22" height="12" rx="6"/>
+    </g>
+  </g>
+  <!-- clock badge: "time since last upload" -->
+  <circle cx="94" cy="94" r="27" fill="url(#badge)" stroke="#fff" stroke-width="5"/>
+  <path d="M94 78 V94 L105 101" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
